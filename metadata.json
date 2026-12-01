@@ -1,0 +1,6 @@
+{
+  "name": "NDWANGU 2.5 – KOTINI LIFESTYLE",
+  "description": "South African luxury streetwear online store for NDWANGU 2.5 – Kotini Lifestyle with nationwide delivery and ZAR checkout.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,673 @@
+{
+  "catalogVersion": 2,
+  "adminPasscodeHash": null,
+  "adminPasscodeSalt": null,
+  "products": [
+    {
+      "id": "ndw-hoodie-01",
+      "sku": "NDW-HD-001",
+      "name": "NDWANGU 2.5 Heritage Hoodie",
+      "category": "Hoodies",
+      "priceZar": 499,
+      "compareAtZar": 650,
+      "description": "Quality business & street hoodie featuring embroidered NDWANGU 2.5 Kotini Lifestyle crest, strong metal-tip drawstrings, kangaroo pocket, ribbed cuffs, and warm inner fleece.",
+      "fabric": "Soft Warm Combed Cotton Fleece",
+      "colorway": "Black · Grey · Italian Green · Italian Red",
+      "colorOptions": [
+        "Black",
+        "Grey",
+        "Italian Green",
+        "Italian Red"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL",
+        "3XL"
+      ],
+      "stock": 31,
+      "isNewArrival": true,
+      "isBestSeller": true,
+      "imageUrl": "/assets/aistudio/file_000000006a188210a74e54a090c8df14_9b0ce5b1.png",
+      "galleryUrls": [
+        "/assets/aistudio/file_000000006a188210a74e54a090c8df14_9b0ce5b1.png",
+        "/assets/aistudio/file_00000000920881f49312c4ba75393bc4_37fa9c3a.png"
+      ],
+      "visualKey": "hoodie-black"
+    },
+    {
+      "id": "ndw-shoe-01",
+      "sku": "NDW-SH-002",
+      "name": "NDWANGU 2.5 Platform Sneaker — Obsidian Red",
+      "category": "Shoes",
+      "priceZar": 1290,
+      "compareAtZar": 1550,
+      "description": "Walk Different. Iconic NDWANGU 2.5 platform sneaker in black knit upper with white stitched overlays, red accent detailing, signature 3-line 2.5 heel tab, and cushioned platform sole.",
+      "fabric": "Breathable Knit Upper · Suede Overlays · Platform Rubber Sole",
+      "colorway": "Black / White / Italian Red Accent",
+      "colorOptions": [
+        "Black / White / Red"
+      ],
+      "sizes": [
+        "UK 6",
+        "UK 7",
+        "UK 8",
+        "UK 9",
+        "UK 10",
+        "UK 11"
+      ],
+      "stock": 17,
+      "isNewArrival": true,
+      "isBestSeller": true,
+      "imageUrl": "/assets/aistudio/file_0000000014bc81f4b640dd41bca32e26_61b4d64b.png",
+      "galleryUrls": [
+        "/assets/aistudio/file_0000000014bc81f4b640dd41bca32e26_61b4d64b.png",
+        "/assets/aistudio/file_00000000de448210aa527bcf95552005_7f3fefcb.png"
+      ],
+      "visualKey": "shoe-black"
+    },
+    {
+      "id": "ndw-shoe-02",
+      "sku": "NDW-SH-003",
+      "name": "NDWANGU 2.5 Stozman Platform Sneaker — Green",
+      "category": "Shoes",
+      "priceZar": 1290,
+      "compareAtZar": 1550,
+      "description": "Signature Stozman 2.5 edition platform sneaker crafted with breathable Italian green & white knit, suede overlays, lace-up closure, and bold 2.5 heel marking.",
+      "fabric": "Breathable Knit Upper · Suede Overlays · Platform Rubber Sole",
+      "colorway": "Italian Green / White / Red Accent",
+      "colorOptions": [
+        "Green / White / Red"
+      ],
+      "sizes": [
+        "UK 6",
+        "UK 7",
+        "UK 8",
+        "UK 9",
+        "UK 10",
+        "UK 11"
+      ],
+      "stock": 3,
+      "isNewArrival": true,
+      "isBestSeller": true,
+      "imageUrl": "/assets/aistudio/file_0000000072708210a6e7bd6185b8ba95_47f5fd28.png",
+      "galleryUrls": [
+        "/assets/aistudio/file_0000000072708210a6e7bd6185b8ba95_47f5fd28.png",
+        "/assets/aistudio/file_0000000014bc81f4b640dd41bca32e26_61b4d64b.png"
+      ],
+      "visualKey": "shoe-runner"
+    },
+    {
+      "id": "ndw-tee-01",
+      "sku": "NDW-TS-004",
+      "name": "NDWANGU 2.5 Kotini Core T-Shirt",
+      "category": "T-Shirts",
+      "priceZar": 299,
+      "description": "Tailored everyday NDWANGU 2.5 cotton tee featuring the circular sewing-machine Kotini Lifestyle 2.5 chest crest. Comfortable fit, durable stitching, and smart casual finish.",
+      "fabric": "100% Combed South African Cotton",
+      "colorway": "Black · White · Italian Green · Italian Red",
+      "colorOptions": [
+        "Black",
+        "White",
+        "Italian Green",
+        "Italian Red"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL",
+        "3XL"
+      ],
+      "stock": 48,
+      "isNewArrival": true,
+      "isBestSeller": true,
+      "imageUrl": "/assets/aistudio/file_00000000920881f49312c4ba75393bc4_37fa9c3a.png",
+      "galleryUrls": [
+        "/assets/aistudio/file_00000000920881f49312c4ba75393bc4_37fa9c3a.png",
+        "/assets/aistudio/dd6a8a6f3a58e2977ee1761cf3bf274e2bb4471cd1694b0ecae1c7e74d07fb8d_fe9ed871.png"
+      ],
+      "visualKey": "tee-black"
+    },
+    {
+      "id": "ndw-tee-02",
+      "sku": "NDW-TS-005",
+      "name": "NDWANGU 2.5 Coding Lifestyle Polo",
+      "category": "T-Shirts",
+      "priceZar": 399,
+      "description": "Jacquard-textured collar golf shirt with Italian green, white, and red collar and cuff tipping, embroidered crest, and 2.5 sleeve flag.",
+      "fabric": "Textured Cotton Piqué Jacquard",
+      "colorway": "Black · Italian Red · Italian Green",
+      "colorOptions": [
+        "Black",
+        "Italian Red",
+        "Italian Green"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "stock": 2,
+      "isNewArrival": true,
+      "isBestSeller": true,
+      "imageUrl": "/assets/aistudio/file_00000000cfe08208827a75cc72280686_baea3fb6.png",
+      "galleryUrls": [
+        "/assets/aistudio/file_00000000cfe08208827a75cc72280686_baea3fb6.png",
+        "/assets/aistudio/file_000000006d3082308a93bd6456aa20ab_227aea5f.png"
+      ],
+      "visualKey": "tee-white"
+    },
+    {
+      "id": "ndw-bucket-01",
+      "sku": "NDW-BH-006",
+      "name": "NDWANGU 2.5 Kotini Bucket Hat",
+      "category": "Bucket Hats",
+      "priceZar": 249,
+      "description": "Durable breathable cotton twill bucket hat with high-density embroidered NDWANGU Kotini Lifestyle 2.5 logo, breathable eyelets, strong brim stitching, and soft inner band.",
+      "fabric": "Breathable Heavy Cotton Twill",
+      "colorway": "Black · White · Green · Red",
+      "colorOptions": [
+        "Black",
+        "White",
+        "Italian Green",
+        "Italian Red"
+      ],
+      "sizes": [
+        "One Size Fits All"
+      ],
+      "stock": 39,
+      "isNewArrival": true,
+      "isBestSeller": true,
+      "imageUrl": "/assets/aistudio/file_000000005d388210981506813d6a716c_dd1e35c2.png",
+      "galleryUrls": [
+        "/assets/aistudio/file_000000005d388210981506813d6a716c_dd1e35c2.png",
+        "/assets/aistudio/file_00000000920881f49312c4ba75393bc4_37fa9c3a.png"
+      ],
+      "visualKey": "bucket-black"
+    },
+    {
+      "id": "ndw-cap-01",
+      "sku": "NDW-CP-007",
+      "name": "NDWANGU 2.5 Classic Embroidered Cap",
+      "category": "Caps",
+      "priceZar": 249,
+      "description": "Structured 6-panel cap featuring front Kotini Lifestyle 2.5 crest embroidery, rear NDWANGU 2.5 stitching, and antique brass adjustable buckle strap.",
+      "fabric": "100% Brushed Cotton Twill",
+      "colorway": "Black · White · Green · Red",
+      "colorOptions": [
+        "Black",
+        "White",
+        "Italian Green",
+        "Italian Red"
+      ],
+      "sizes": [
+        "One Size"
+      ],
+      "stock": 44,
+      "isNewArrival": false,
+      "isBestSeller": true,
+      "imageUrl": "/assets/aistudio/file_00000000a91081f487a3797cdd7b8a48_14e7464c.png",
+      "visualKey": "cap-black"
+    },
+    {
+      "id": "ndw-cap-02",
+      "sku": "NDW-CP-008",
+      "name": "NDWANGU 2.5 Sewing Crest Snapback",
+      "category": "Caps",
+      "priceZar": 249,
+      "description": "Matte black structured snapback cap showcasing the bold front sewing-machine tricolore crest and curved NDWANGU 2.5 rear lettering.",
+      "fabric": "Heavyweight Structured Cotton Twill",
+      "colorway": "Jet Black / Tricolore Crest",
+      "colorOptions": [
+        "Black"
+      ],
+      "sizes": [
+        "One Size"
+      ],
+      "stock": 30,
+      "isNewArrival": true,
+      "isBestSeller": false,
+      "imageUrl": "/assets/aistudio/file_0000000019a08211be14b45593fa643f_ee17bb6a.png",
+      "visualKey": "cap-black"
+    },
+    {
+      "id": "ndw-cap-03",
+      "sku": "NDW-CP-009",
+      "name": "NDWANGU 2.5 White 5-Panel Cap",
+      "category": "Caps",
+      "priceZar": 249,
+      "description": "Crisp chalk white 5-panel camp cap with metal air eyelets and circular NDWANGU 2.5 sewing-machine patch.",
+      "fabric": "100% Crisp Cotton Canvas",
+      "colorway": "Chalk White / Tricolore Crest",
+      "colorOptions": [
+        "White"
+      ],
+      "sizes": [
+        "One Size"
+      ],
+      "stock": 8,
+      "isNewArrival": true,
+      "isBestSeller": false,
+      "imageUrl": "/assets/aistudio/file_00000000d6f88210ade58f95492455ce_6bd2d4f6.png",
+      "visualKey": "cap-red"
+    },
+    {
+      "id": "ndw-track-01",
+      "sku": "NDW-TR-010",
+      "name": "NDWANGU 2.5 Kotini Full Tracksuit",
+      "category": "Tracksuits",
+      "priceZar": 700,
+      "compareAtZar": 890,
+      "description": "Full two-piece zip jacket and matching tapered tracksuit bottoms with twin sleeve piping and signature NDWANGU 2.5 chest crest.",
+      "fabric": "Midweight Fleece & Technical Knit",
+      "colorway": "Black · Grey · Navy · Cream · Green",
+      "colorOptions": [
+        "Black",
+        "Grey",
+        "Navy",
+        "Cream",
+        "Italian Green"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "stock": 20,
+      "isNewArrival": true,
+      "isBestSeller": true,
+      "imageUrl": "/assets/aistudio/dd6a8a6f3a58e2977ee1761cf3bf274e2bb4471cd1694b0ecae1c7e74d07fb8d_fe9ed871.png",
+      "visualKey": "tracksuit-black"
+    },
+    {
+      "id": "ndw-track-02",
+      "sku": "NDW-TR-011",
+      "name": "NDWANGU 2.5 Culture Track Jacket & Cargo Set",
+      "category": "Tracksuits",
+      "priceZar": 850,
+      "description": "Premium tailored track jacket with white piping, tricolore ribbed cuffs, and matching cargo joggers from the Culture × Style × Forever collection.",
+      "fabric": "Structured Cotton-Nylon Blend",
+      "colorway": "Obsidian Black / Chalk Piping / Tricolore Rib",
+      "colorOptions": [
+        "Obsidian Black"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "stock": 16,
+      "isNewArrival": true,
+      "isBestSeller": false,
+      "imageUrl": "/assets/aistudio/file_000000006d3082308a93bd6456aa20ab_227aea5f.png",
+      "visualKey": "tracksuit-nylon"
+    },
+    {
+      "id": "ndw-tee-03",
+      "sku": "NDW-TS-012",
+      "name": "Stozman 2.5 STZ Oversized Tee & Bucket Set",
+      "category": "T-Shirts",
+      "priceZar": 499,
+      "description": "Built Different. Made 2.5. Heavyweight washed black STZ 2.5 boxy tee with vertical back spine print, paired cleanly with earth-tone or black bucket options.",
+      "fabric": "280gsm Heavy Washed Cotton",
+      "colorway": "Black / Tan · Tan / Black · Black / Black",
+      "colorOptions": [
+        "Black/Tan",
+        "Tan/Black",
+        "Black/Black"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "stock": 22,
+      "isNewArrival": true,
+      "isBestSeller": false,
+      "imageUrl": "/assets/aistudio/file_000000000fec71fd97665cee444b53c1_06530657.png",
+      "visualKey": "tee-black"
+    },
+    {
+      "id": "ndw-tee-04",
+      "sku": "NDW-TS-013",
+      "name": "Stoz Creative Moonlit Tree Graphic Tee",
+      "category": "T-Shirts",
+      "priceZar": 350,
+      "description": "Washed black heavyweight streetwear T-shirt featuring detailed monochrome landscape illustration, chest crown emblem, and bold red sleeve typography.",
+      "fabric": "100% Washed Heavy Jersey",
+      "colorway": "Washed Black / White / Red",
+      "colorOptions": [
+        "Washed Black"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "stock": 19,
+      "isNewArrival": false,
+      "isBestSeller": false,
+      "imageUrl": "/assets/aistudio/file_00000000960482109e62c7c5fa692057_590cf3df.png",
+      "visualKey": "tee-black"
+    },
+    {
+      "id": "ndw-tee-05",
+      "sku": "NDW-TS-014",
+      "name": "Stoz Creative Rider Back-Print Tee",
+      "category": "T-Shirts",
+      "priceZar": 350,
+      "description": "Full-back graphic art streetwear tee from Stoz Creative × NDWANGU 2.5, cut with a relaxed drop shoulder.",
+      "fabric": "100% Washed Heavy Jersey",
+      "colorway": "Washed Black / Multi Artwork",
+      "colorOptions": [
+        "Washed Black"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "stock": 17,
+      "isNewArrival": false,
+      "isBestSeller": false,
+      "imageUrl": "/assets/aistudio/file_00000000e9cc8211923370ff1391bfcf_e2feb277.png",
+      "visualKey": "tee-black"
+    },
+    {
+      "id": "ndw-bucket-02",
+      "sku": "NDW-BH-015",
+      "name": "Stozman 2.5 S 2.5 Embroidered Bucket Hat",
+      "category": "Bucket Hats",
+      "priceZar": 180,
+      "description": "Clean embroidered S 2.5 Kotini bucket hat crafted for everyday South African street wear.",
+      "fabric": "100% Brushed Cotton Canvas",
+      "colorway": "Black · Khaki Tan",
+      "colorOptions": [
+        "Black/Tan",
+        "Tan/Black",
+        "Black/Black"
+      ],
+      "sizes": [
+        "One Size"
+      ],
+      "stock": 28,
+      "isNewArrival": false,
+      "isBestSeller": false,
+      "imageUrl": "/assets/aistudio/file_000000000fec71fd97665cee444b53c1_06530657.png",
+      "visualKey": "bucket-white"
+    },
+    {
+      "id": "ndw-acc-01",
+      "sku": "NDW-AC-016",
+      "name": "NDWANGU 2.5 Side Bag, Duffel & Socks Bundle",
+      "category": "Accessories",
+      "priceZar": 450,
+      "description": "Complete Kotini accessories set featuring the embroidered crossbody side bag, travel duffel, and tricolore crew socks.",
+      "fabric": "Ballistic Nylon & Combed Cotton Socks",
+      "colorway": "Obsidian Black / Kotini Crest",
+      "colorOptions": [
+        "Black"
+      ],
+      "sizes": [
+        "One Size"
+      ],
+      "stock": 25,
+      "isNewArrival": true,
+      "isBestSeller": true,
+      "imageUrl": "/assets/aistudio/dd6a8a6f3a58e2977ee1761cf3bf274e2bb4471cd1694b0ecae1c7e74d07fb8d_fe9ed871.png",
+      "visualKey": "crossbody"
+    }
+  ],
+  "users": [
+    {
+      "id": "usr_fd20afcc",
+      "fullName": "Bongani Sfiso",
+      "email": "sfisodhludhlu12@gmail.com",
+      "phone": "+27658398931",
+      "province": "Gauteng",
+      "city": "Nigel",
+      "street": "4542 jordan street duduza,nigel",
+      "suburb": "Nigel",
+      "postalCode": "1496",
+      "passwordSalt": "70631713a306d60ede0ef8323f30d2bf",
+      "passwordHash": "34c8a79aa668816c48b4e178b4e2256e568d7c721e082f3d229fb8eca4217c6b6a952256da718cd416c0f1134d2dbb30a54a2700a3eaacc9e4e9dc7d8f72c09c",
+      "createdAt": "2026-11-30T18:42:22.953Z"
+    }
+  ],
+  "orders": [
+    {
+      "id": "ord_65bece7b",
+      "orderNumber": "NDW-2026-1044",
+      "userId": "usr_fd20afcc",
+      "createdAt": "2026-11-30T18:45:55.433Z",
+      "status": "Order Placed",
+      "waybill": "TCG-SA-924184",
+      "courierPartner": "The Courier Guy",
+      "estimatedDelivery": "2–4 Business Days Nationwide",
+      "deliveryMethod": "courier_standard",
+      "paymentProvider": "payfast",
+      "paymentState": "Prepared (Awaiting Gateway)",
+      "subtotalZar": 2437,
+      "discountZar": 0,
+      "shippingZar": 0,
+      "totalZar": 2437,
+      "address": {
+        "fullName": "Bongani Sfiso",
+        "email": "sfisodhludhlu12@gmail.com",
+        "phone": "+27658398931",
+        "street": "4542 jordan street duduza,nigel",
+        "suburb": "Nigel",
+        "city": "Nigel",
+        "province": "Gauteng",
+        "postalCode": "1496"
+      },
+      "items": [
+        {
+          "productId": "ndw-hoodie-01",
+          "name": "NDWANGU 2.5 Heritage Hoodie",
+          "category": "Hoodies",
+          "size": "S",
+          "quantity": 1,
+          "unitPriceZar": 499,
+          "lineTotalZar": 499
+        },
+        {
+          "productId": "ndw-shoe-01",
+          "name": "NDWANGU 2.5 Platform Sneaker — Obsidian Red",
+          "category": "Shoes",
+          "size": "UK 6",
+          "quantity": 1,
+          "unitPriceZar": 1290,
+          "lineTotalZar": 1290
+        },
+        {
+          "productId": "ndw-tee-02",
+          "name": "NDWANGU 2.5 Coding Lifestyle Polo",
+          "category": "T-Shirts",
+          "size": "S",
+          "quantity": 1,
+          "unitPriceZar": 399,
+          "lineTotalZar": 399
+        },
+        {
+          "productId": "ndw-bucket-01",
+          "name": "NDWANGU 2.5 Kotini Bucket Hat",
+          "category": "Bucket Hats",
+          "size": "One Size Fits All",
+          "quantity": 1,
+          "unitPriceZar": 249,
+          "lineTotalZar": 249
+        }
+      ],
+      "timeline": [
+        {
+          "step": "Order Placed",
+          "timestamp": "2026-11-30T18:45:55.433Z",
+          "note": "Order confirmed via PAYFAST (ZAR Gateway Ready)."
+        },
+        {
+          "step": "Packed in Johannesburg",
+          "timestamp": null,
+          "note": "Pending studio & courier milestone."
+        },
+        {
+          "step": "Handed to Courier",
+          "timestamp": null,
+          "note": "Pending studio & courier milestone."
+        },
+        {
+          "step": "In Regional Transit",
+          "timestamp": null,
+          "note": "Pending studio & courier milestone."
+        },
+        {
+          "step": "Out for Delivery",
+          "timestamp": null,
+          "note": "Pending studio & courier milestone."
+        },
+        {
+          "step": "Delivered",
+          "timestamp": null,
+          "note": "Pending studio & courier milestone."
+        }
+      ]
+    },
+    {
+      "id": "ord-seed-1042",
+      "orderNumber": "NDW-2026-1042",
+      "userId": null,
+      "createdAt": "2026-11-28T09:15:00.000Z",
+      "status": "In Regional Transit",
+      "waybill": "TCG-JHB-884210",
+      "courierPartner": "The Courier Guy",
+      "estimatedDelivery": "1–2 Business Days",
+      "deliveryMethod": "courier_standard",
+      "paymentProvider": "payfast",
+      "paymentState": "Prepared (Awaiting Gateway)",
+      "subtotalZar": 1789,
+      "discountZar": 0,
+      "shippingZar": 0,
+      "totalZar": 1789,
+      "address": {
+        "fullName": "Thabo Mokoena",
+        "email": "thabo.sample@kotini.co.za",
+        "phone": "+27 82 555 0142",
+        "street": "4542 Jordan Streets",
+        "suburb": "Duduza",
+        "city": "Nigel",
+        "province": "Gauteng",
+        "postalCode": "1496"
+      },
+      "items": [
+        {
+          "productId": "ndw-shoe-01",
+          "name": "NDWANGU 2.5 Platform Sneaker — Obsidian Red",
+          "category": "Shoes",
+          "size": "UK 9",
+          "quantity": 1,
+          "unitPriceZar": 1290,
+          "lineTotalZar": 1290
+        },
+        {
+          "productId": "ndw-hoodie-01",
+          "name": "NDWANGU 2.5 Heritage Hoodie",
+          "category": "Hoodies",
+          "size": "L",
+          "quantity": 1,
+          "unitPriceZar": 499,
+          "lineTotalZar": 499
+        }
+      ],
+      "timeline": [
+        {
+          "step": "Order Placed",
+          "timestamp": "2026-11-28T09:15:00.000Z",
+          "note": "Order confirmed in ZAR."
+        },
+        {
+          "step": "Packed in Johannesburg",
+          "timestamp": "2026-11-28T13:40:00.000Z",
+          "note": "Quality checked & sealed at Duduza / JHB hub."
+        },
+        {
+          "step": "Handed to Courier",
+          "timestamp": "2026-11-29T08:10:00.000Z",
+          "note": "Collected by The Courier Guy."
+        },
+        {
+          "step": "In Regional Transit",
+          "timestamp": "2026-11-30T06:30:00.000Z",
+          "note": "Departed Gauteng sorting hub."
+        },
+        {
+          "step": "Out for Delivery",
+          "timestamp": null,
+          "note": "Pending local driver dispatch."
+        },
+        {
+          "step": "Delivered",
+          "timestamp": null,
+          "note": "Awaiting signature at destination."
+        }
+      ]
+    }
+  ],
+  "newsletterSubscribers": [
+    {
+      "id": "sub_66050eb6",
+      "email": "kotini.fan@example.co.za",
+      "subscribedAt": "2026-11-30T18:49:25.027Z"
+    }
+  ],
+  "reviews": [
+    {
+      "id": "rev-seed-1",
+      "productId": "ndw-hoodie-01",
+      "authorName": "Kagiso M.",
+      "rating": 5,
+      "title": "Heavy fleece and clean crest embroidery",
+      "comment": "Ordered the black hoodie in Large to Sandton. Warm inside, solid cuffs, and the Italian green and red crest stands out cleanly.",
+      "sizePurchased": "L",
+      "verifiedCustomer": true,
+      "createdAt": "2026-11-24T11:20:00.000Z"
+    },
+    {
+      "id": "rev-seed-2",
+      "productId": "ndw-hoodie-01",
+      "authorName": "Zanele N.",
+      "rating": 5,
+      "title": "Delivered fast to Durban",
+      "comment": "Arrived in 2 days with The Courier Guy. True to the SA size chart and super comfortable for evening wear.",
+      "sizePurchased": "M",
+      "verifiedCustomer": true,
+      "createdAt": "2026-11-26T15:45:00.000Z"
+    },
+    {
+      "id": "rev-seed-3",
+      "productId": "ndw-shoe-01",
+      "authorName": "Siyabonga K.",
+      "rating": 5,
+      "title": "Walk Different — solid platform sole",
+      "comment": "Comfortable all day and the knit upper breathes well. UK 9 fits true to size.",
+      "sizePurchased": "UK 9",
+      "verifiedCustomer": true,
+      "createdAt": "2026-11-27T09:10:00.000Z"
+    }
+  ]
+}
